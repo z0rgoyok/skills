@@ -1,0 +1,7 @@
+interface:
+  display_name: "Anti-Slop UI — ремесленный дизайн"
+  short_description: "Анти-ИИ-слоп стандарт для UI, UX-копирайтинга, a11y и адаптивности"
+  default_prompt: "Используй $anti-slop-ui для проектирования, редизайна, полировки или аудита интерфейса без шаблонных ИИ-паттернов."
+
+policy:
+  allow_implicit_invocation: true
